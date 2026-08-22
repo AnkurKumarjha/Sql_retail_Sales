@@ -28,7 +28,7 @@ The raw data (`retail.csv`) contains **2,000 transaction records** across **11 c
 | `gender` | Customer gender |
 | `age` | Customer age |
 | `category` | Product category (Clothing, Beauty, Electronics) |
-| `quantiy` *(sic)* | Quantity of items sold |
+| `quantity` | Quantity of items sold |
 | `price_per_unit` | Price per unit |
 | `cogs` | Cost of goods sold |
 | `total_sale` | Total sale amount |
